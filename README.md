@@ -1,6 +1,6 @@
 # Relay board
 
-This is a pcb I designed in 2010 to breakout some relays to screw headers.
+This is a PCB I designed in 2010 to break out some relays to screw headers.
 
 ![](MB006-A.jpg)
 ![](MB006-sch.png)
